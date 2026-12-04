@@ -9,14 +9,13 @@
   categories:
   - Financial information and advice
   status: working paper
-  description: 'We examine financial literacy in South Africa using a nationally representative
-    survey conducted in 2017 that includes standardized questions on financial literacy
-    used in over 140 countries. South Africa follows patterns found in other countries:
-    less educated and low-income respondents display low levels of financial literacy.
-    Most countries have large gender gaps in financial literacy while the gender gap
-    is absent in South Africa. The absence of an aggregate gender gap masks two offsetting
-    patterns. Men are more financially literate than their female partners, but single
-    women are more financially literate than single men.'
+  description: We examine financial literacy in South Africa using a nationally representative
+    survey conducted in 2017 that includes standardized financial literacy questions
+    used in over 140 countries. Consistent with international patterns, financial
+    literacy is lower among less educated and low-income respondents. Unlike the substantial
+    gender gaps documented in many countries, South Africa's overall gender gap is
+    small. The gap is larger within couples, favoring men, but narrows after accounting
+    for partners' individual characteristics, including education and employment.
   chf_links:
   - label: Working paper
     url: /research/papers/Nanziri-Olckers-2026-Financial-Literacy-in-South-Africa.pdf
